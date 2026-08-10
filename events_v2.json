@@ -1,0 +1,242 @@
+{
+  "leagues": [
+    {
+      "idLeague": "4328",
+      "idAPIfootballv3": "39",
+      "idCup": "0",
+      "strLeague": "English Premier League",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "strWebsite": "www.premierleague.com",
+      "leagueUrl": "https://www.thesportsdb.com/league/4328-english-premier-league",
+      "metadata": {
+        "leagueLogo": 47,
+        "last_sync_at": "2026-12-10T17:40:52Z"
+      },
+      "events": [
+        {
+          "idEvent": "2494144",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "15",
+          "dateEvent": "2026-12-13",
+          "strTime": "14:00:00",
+          "strTimestamp": "2026-12-13T14:00:00",
+          "strEvent": "Brighton and Hove Albion vs Everton",
+          "idHomeTeam": "133619",
+          "strHomeTeam": "Brighton and Hove Albion",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
+          "idAwayTeam": "133615",
+          "strAwayTeam": "Everton",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/0bjwys1784549399.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-12T00:35:59Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-12T00:35:59Z",
+              "event_url": "https://www.thesportsdb.com/event/2494144-brighton-and-hove-albion-vs-everton",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/7942-st%c3%b6%c3%b0-2-sport-2-is-tv-schedule",
+                "/channel/229-sky-sport-7-nz-tv-schedule",
+                "/channel/8647-sky-sports-premier-league-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsPremierLeagueROI.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494142",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "15",
+          "dateEvent": "2026-12-13",
+          "strTime": "14:00:00",
+          "strTimestamp": "2026-12-13T14:00:00",
+          "strEvent": "Arsenal vs Bournemouth",
+          "idHomeTeam": "133604",
+          "strHomeTeam": "Arsenal",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
+          "idAwayTeam": "134301",
+          "strAwayTeam": "Bournemouth",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/3j5zij1784549398.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-12T01:36:15Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-12T01:36:15Z",
+              "event_url": "https://www.thesportsdb.com/event/2494142-arsenal-vs-bournemouth",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/7941-st%c3%b6%c3%b0-2-sport-is-tv-schedule",
+                "/channel/226-sky-sport-3-nz-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494149",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "15",
+          "dateEvent": "2026-12-13",
+          "strTime": "16:30:00",
+          "strTimestamp": "2026-12-13T16:30:00",
+          "strEvent": "Coventry City vs Aston Villa",
+          "idHomeTeam": "133625",
+          "strHomeTeam": "Coventry City",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png",
+          "idAwayTeam": "133601",
+          "strAwayTeam": "Aston Villa",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/nrk0po1787740864.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-12T01:36:17Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-12T01:36:17Z",
+              "event_url": "https://www.thesportsdb.com/event/2494149-coventry-city-vs-aston-villa",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/7941-st%c3%b6%c3%b0-2-sport-is-tv-schedule",
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494145",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "15",
+          "dateEvent": "2026-12-13",
+          "strTime": "19:00:00",
+          "strTimestamp": "2026-12-13T19:00:00",
+          "strEvent": "Crystal Palace vs Manchester United",
+          "idHomeTeam": "133632",
+          "strHomeTeam": "Crystal Palace",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png",
+          "idAwayTeam": "133612",
+          "strAwayTeam": "Manchester United",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/mrw7sy1784549400.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-12T01:36:20Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-12T01:36:20Z",
+              "event_url": "https://www.thesportsdb.com/event/2494145-crystal-palace-vs-manchester-united",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/6518-tnt-sports-1-tv-schedule"
+              ]
+            },
+            "channels": [
+              "TNTSports1.uk@HD"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/9308/index.m3u8",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47868",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://kstv.us:8080/live/Kh2fHxR0c8/3333726709/47868.ts",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event 4K",
+      "url": "http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1281430.m3u8",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "4K"
+      }
+    },
+    {
+      "title": "Sky Sports Premier League",
+      "url": "http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/9334/index.m3u8",
+      "tvg": {
+        "id": "SkySportsPremierLeagueROI.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Premier League",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47871",
+      "tvg": {
+        "id": "SkySportsPremierLeagueROI.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "TNT Sports 1",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47850",
+      "tvg": {
+        "id": "TNTSports1.uk@HD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    },
+    {
+      "title": "TNT Sports 1",
+      "url": "http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894977&extension=ts&play_token=W2HvDO5iES",
+      "tvg": {
+        "id": "TNTSports1.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    }
+  ]
+}
