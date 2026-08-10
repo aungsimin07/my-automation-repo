@@ -1,0 +1,588 @@
+{
+  "leagues": [
+    {
+      "idLeague": "4328",
+      "idAPIfootballv3": "39",
+      "idCup": "0",
+      "strLeague": "English Premier League",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "strWebsite": "www.premierleague.com",
+      "leagueUrl": "https://www.thesportsdb.com/league/4328-english-premier-league",
+      "metadata": {
+        "leagueLogo": 47,
+        "last_sync_at": "2026-12-24T17:40:52Z"
+      },
+      "events": [
+        {
+          "idEvent": "2494168",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "17",
+          "dateEvent": "2026-12-26",
+          "strTime": "12:30:00",
+          "strTimestamp": "2026-12-26T12:30:00",
+          "strEvent": "Aston Villa vs Leeds United",
+          "idHomeTeam": "133601",
+          "strHomeTeam": "Aston Villa",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png",
+          "idAwayTeam": "133635",
+          "strAwayTeam": "Leeds United",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/soyr451787740866.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-25T01:36:31Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-25T01:36:31Z",
+              "event_url": "https://www.thesportsdb.com/event/2494168-aston-villa-vs-leeds-united",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/6518-tnt-sports-1-tv-schedule",
+                "/channel/5938-usa-network-tv-schedule",
+                "/channel/5085-universo-tv-schedule",
+                "/channel/7074-sky-sport-now-tv-schedule",
+                "/channel/6786-stan-sport-au-tv-schedule"
+              ]
+            },
+            "channels": [
+              "TNTSports1.uk@HD",
+              "USANetwork.us@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494163",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "17",
+          "dateEvent": "2026-12-26",
+          "strTime": "15:00:00",
+          "strTimestamp": "2026-12-26T15:00:00",
+          "strEvent": "Everton vs Sunderland",
+          "idHomeTeam": "133615",
+          "strHomeTeam": "Everton",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png",
+          "idAwayTeam": "133603",
+          "strAwayTeam": "Sunderland",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/f2r7nf1784549415.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-25T01:36:36Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-25T01:36:36Z",
+              "event_url": "https://www.thesportsdb.com/event/2494163-everton-vs-sunderland",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/225-sky-sport-2-nz-tv-schedule",
+                "/channel/5938-usa-network-tv-schedule",
+                "/channel/5085-universo-tv-schedule",
+                "/channel/7074-sky-sport-now-tv-schedule",
+                "/channel/6786-stan-sport-au-tv-schedule"
+              ]
+            },
+            "channels": [
+              "USANetwork.us@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494167",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "17",
+          "dateEvent": "2026-12-26",
+          "strTime": "17:30:00",
+          "strTimestamp": "2026-12-26T17:30:00",
+          "strEvent": "Hull City vs Liverpool",
+          "idHomeTeam": "133617",
+          "strHomeTeam": "Hull City",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png",
+          "idAwayTeam": "133602",
+          "strAwayTeam": "Liverpool",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/z1em2q1784549418.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-25T01:36:21Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-25T01:36:21Z",
+              "event_url": "https://www.thesportsdb.com/event/2494167-hull-city-vs-liverpool",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule",
+                "/channel/6969-telemundo-tv-schedule",
+                "/channel/5085-universo-tv-schedule",
+                "/channel/7074-sky-sport-now-tv-schedule",
+                "/channel/6786-stan-sport-au-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494161",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "17",
+          "dateEvent": "2026-12-26",
+          "strTime": "20:00:00",
+          "strTimestamp": "2026-12-26T20:00:00",
+          "strEvent": "Newcastle United vs Manchester City",
+          "idHomeTeam": "134777",
+          "strHomeTeam": "Newcastle United",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png",
+          "idAwayTeam": "133613",
+          "strAwayTeam": "Manchester City",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/io74lm1793220264.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-25T01:36:23Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-25T01:36:23Z",
+              "event_url": "https://www.thesportsdb.com/event/2494161-newcastle-united-vs-manchester-city",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/8646-sky-sports-main-event-tv-schedule",
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule",
+                "/channel/6969-telemundo-tv-schedule",
+                "/channel/5085-universo-tv-schedule",
+                "/channel/7074-sky-sport-now-tv-schedule",
+                "/channel/6786-stan-sport-au-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494169",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "17",
+          "dateEvent": "2026-12-27",
+          "strTime": "14:00:00",
+          "strTimestamp": "2026-12-27T14:00:00",
+          "strEvent": "Coventry City vs Chelsea",
+          "idHomeTeam": "133625",
+          "strHomeTeam": "Coventry City",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png",
+          "idAwayTeam": "133610",
+          "strAwayTeam": "Chelsea",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/0q22vw1785931556.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-26T00:36:23Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-26T00:36:23Z",
+              "event_url": "https://www.thesportsdb.com/event/2494169-coventry-city-vs-chelsea",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule",
+                "/channel/5938-usa-network-tv-schedule",
+                "/channel/6969-telemundo-tv-schedule",
+                "/channel/6786-stan-sport-au-tv-schedule",
+                "/channel/7074-sky-sport-now-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD",
+              "USANetwork.us@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494160",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "17",
+          "dateEvent": "2026-12-27",
+          "strTime": "16:30:00",
+          "strTimestamp": "2026-12-27T16:30:00",
+          "strEvent": "Manchester United vs Nottingham Forest",
+          "idHomeTeam": "133612",
+          "strHomeTeam": "Manchester United",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
+          "idAwayTeam": "133720",
+          "strAwayTeam": "Nottingham Forest",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/nnvihc1784549413.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-26T00:36:24Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-26T00:36:24Z",
+              "event_url": "https://www.thesportsdb.com/event/2494160-manchester-united-vs-nottingham-forest",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule",
+                "/channel/5938-usa-network-tv-schedule",
+                "/channel/6969-telemundo-tv-schedule",
+                "/channel/6786-stan-sport-au-tv-schedule",
+                "/channel/7074-sky-sport-now-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD",
+              "USANetwork.us@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494165",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "17",
+          "dateEvent": "2026-12-27",
+          "strTime": "19:00:00",
+          "strTimestamp": "2026-12-27T19:00:00",
+          "strEvent": "Crystal Palace vs Arsenal",
+          "idHomeTeam": "133632",
+          "strHomeTeam": "Crystal Palace",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png",
+          "idAwayTeam": "133604",
+          "strAwayTeam": "Arsenal",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/plpoew1784549417.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-26T00:36:26Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-26T00:36:26Z",
+              "event_url": "https://www.thesportsdb.com/event/2494165-crystal-palace-vs-arsenal",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/8646-sky-sports-main-event-tv-schedule",
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule",
+                "/channel/6969-telemundo-tv-schedule",
+                "/channel/6786-stan-sport-au-tv-schedule",
+                "/channel/7074-sky-sport-now-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4329",
+      "idAPIfootballv3": "40",
+      "idCup": "0",
+      "strLeague": "English League Championship",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/ty5a681688770169.png",
+      "strWebsite": "www.efl.com/competitions/efl-championship",
+      "leagueUrl": "https://www.thesportsdb.com/league/4329-english-league-championship",
+      "metadata": {
+        "leagueLogo": 48,
+        "last_sync_at": "2026-12-24T17:40:54Z"
+      },
+      "events": [
+        {
+          "idEvent": "2501519",
+          "idLeague": "4329",
+          "strLeague": "English League Championship",
+          "intRound": "23",
+          "dateEvent": "2026-12-26",
+          "strTime": "12:30:00",
+          "strTimestamp": "2026-12-26T12:30:00",
+          "strEvent": "Bolton Wanderers vs Burnley",
+          "idHomeTeam": "133606",
+          "strHomeTeam": "Bolton Wanderers",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yvxxrv1448808301.png",
+          "idAwayTeam": "133623",
+          "strAwayTeam": "Burnley",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ql7nl31686893820.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/8di24d1782468197.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-25T01:36:12Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-25T01:36:12Z",
+              "event_url": "https://www.thesportsdb.com/event/2501519-bolton-wanderers-vs-burnley",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/8005-sky-sports-tv-schedule",
+                "/channel/6001-paramount-us-tv-schedule",
+                "/channel/5990-cbs-sports-network-usa-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBSSportsNetworkUSA.us@SD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2501517",
+          "idLeague": "4329",
+          "strLeague": "English League Championship",
+          "intRound": "23",
+          "dateEvent": "2026-12-26",
+          "strTime": "12:30:00",
+          "strTimestamp": "2026-12-26T12:30:00",
+          "strEvent": "Sheffield United vs Middlesbrough",
+          "idHomeTeam": "133811",
+          "strHomeTeam": "Sheffield United",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w7f8pj1672950689.png",
+          "idAwayTeam": "133628",
+          "strAwayTeam": "Middlesbrough",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/advjg71780068902.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/5slj8y1782468196.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-25T01:36:28Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-25T01:36:28Z",
+              "event_url": "https://www.thesportsdb.com/event/2501517-sheffield-united-vs-middlesbrough",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/8648-sky-sports-football-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsFootball.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2501515",
+          "idLeague": "4329",
+          "strLeague": "English League Championship",
+          "intRound": "23",
+          "dateEvent": "2026-12-26",
+          "strTime": "15:00:00",
+          "strTimestamp": "2026-12-26T15:00:00",
+          "strEvent": "West Ham United vs Norwich City",
+          "idHomeTeam": "133636",
+          "strHomeTeam": "West Ham United",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yutyxs1467459956.png",
+          "idAwayTeam": "133608",
+          "strAwayTeam": "Norwich City",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pabczm1679951464.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/g93tcq1782468194.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-25T01:36:14Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-25T01:36:14Z",
+              "event_url": "https://www.thesportsdb.com/event/2501515-west-ham-united-vs-norwich-city",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/8005-sky-sports-tv-schedule",
+                "/channel/6001-paramount-us-tv-schedule",
+                "/channel/5990-cbs-sports-network-usa-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBSSportsNetworkUSA.us@SD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4330",
+      "idAPIfootballv3": "179",
+      "idCup": "0",
+      "strLeague": "Scottish Premier League",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/72d3zc1688333496.png",
+      "strWebsite": "www.spfl.co.uk",
+      "leagueUrl": "https://www.thesportsdb.com/league/4330-scottish-premier-league",
+      "metadata": {
+        "leagueLogo": 64,
+        "last_sync_at": "2026-12-24T17:43:21Z"
+      },
+      "events": [
+        {
+          "idEvent": "2494525",
+          "idLeague": "4330",
+          "strLeague": "Scottish Premier League",
+          "intRound": "20",
+          "dateEvent": "2026-12-26",
+          "strTime": "17:45:00",
+          "strTimestamp": "2026-12-26T17:45:00",
+          "strEvent": "Kilmarnock vs Rangers",
+          "idHomeTeam": "133645",
+          "strHomeTeam": "Kilmarnock",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ihxzq71785820059.png",
+          "idAwayTeam": "133642",
+          "strAwayTeam": "Rangers",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zgrbl21788969413.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/9ndknp1782193370.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-25T01:36:16Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-25T01:36:16Z",
+              "event_url": "https://www.thesportsdb.com/event/2494525-kilmarnock-vs-rangers",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/5990-cbs-sports-network-usa-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBSSportsNetworkUSA.us@SD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494527",
+          "idLeague": "4330",
+          "strLeague": "Scottish Premier League",
+          "intRound": "20",
+          "dateEvent": "2026-12-27",
+          "strTime": "12:00:00",
+          "strTimestamp": "2026-12-27T12:00:00",
+          "strEvent": "Heart of Midlothian vs Hibernian",
+          "idHomeTeam": "133643",
+          "strHomeTeam": "Heart of Midlothian",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/twqvyt1447597939.png",
+          "idAwayTeam": "133646",
+          "strAwayTeam": "Hibernian",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qjys3z1684928969.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/tm20sc1782193371.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-26T00:36:16Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-26T00:36:16Z",
+              "event_url": "https://www.thesportsdb.com/event/2494527-heart-of-midlothian-vs-hibernian",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/5990-cbs-sports-network-usa-tv-schedule",
+                "/channel/8648-sky-sports-football-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBSSportsNetworkUSA.us@SD",
+              "SkySportsFootball.uk@HD"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "title": "CBS Sports Network USA",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/15944",
+      "tvg": {
+        "id": "CBSSportsNetworkUSA.us@SD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    },
+    {
+      "title": "Sky Sports Football",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47866",
+      "tvg": {
+        "id": "SkySportsFootball.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/9308/index.m3u8",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47868",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://kstv.us:8080/live/Kh2fHxR0c8/3333726709/47868.ts",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event 4K",
+      "url": "http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1281430.m3u8",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "4K"
+      }
+    },
+    {
+      "title": "TNT Sports 1",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47850",
+      "tvg": {
+        "id": "TNTSports1.uk@HD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    },
+    {
+      "title": "TNT Sports 1",
+      "url": "http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894977&extension=ts&play_token=W2HvDO5iES",
+      "tvg": {
+        "id": "TNTSports1.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "USA Network",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/15905",
+      "tvg": {
+        "id": "USANetwork.us@HD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    }
+  ]
+}
