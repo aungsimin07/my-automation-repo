@@ -1,0 +1,478 @@
+{
+  "leagues": [
+    {
+      "idLeague": "4328",
+      "idAPIfootballv3": "39",
+      "idCup": "0",
+      "strLeague": "English Premier League",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "strWebsite": "www.premierleague.com",
+      "leagueUrl": "https://www.thesportsdb.com/league/4328-english-premier-league",
+      "metadata": {
+        "leagueLogo": 47,
+        "last_sync_at": "2026-12-03T17:40:52Z"
+      },
+      "events": [
+        {
+          "idEvent": "2494133",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "14",
+          "dateEvent": "2026-12-06",
+          "strTime": "14:00:00",
+          "strTimestamp": "2026-12-06T14:00:00",
+          "strEvent": "Everton vs Fulham",
+          "idHomeTeam": "133615",
+          "strHomeTeam": "Everton",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png",
+          "idAwayTeam": "133600",
+          "strAwayTeam": "Fulham",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/8m3roh1784549390.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:06Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:06Z",
+              "event_url": "https://www.thesportsdb.com/event/2494133-everton-vs-fulham",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/7941-st%c3%b6%c3%b0-2-sport-is-tv-schedule",
+                "/channel/8647-sky-sports-premier-league-tv-schedule",
+                "/channel/229-sky-sport-7-nz-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsPremierLeagueROI.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494131",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "14",
+          "dateEvent": "2026-12-06",
+          "strTime": "14:00:00",
+          "strTimestamp": "2026-12-06T14:00:00",
+          "strEvent": "Newcastle United vs Sunderland",
+          "idHomeTeam": "134777",
+          "strHomeTeam": "Newcastle United",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png",
+          "idAwayTeam": "133603",
+          "strAwayTeam": "Sunderland",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/tduoyr1793220262.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:13Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:13Z",
+              "event_url": "https://www.thesportsdb.com/event/2494131-newcastle-united-vs-sunderland",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/7942-st%c3%b6%c3%b0-2-sport-2-is-tv-schedule",
+                "/channel/1168-sony-liv-tv-schedule",
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494134",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "14",
+          "dateEvent": "2026-12-06",
+          "strTime": "16:30:00",
+          "strTimestamp": "2026-12-06T16:30:00",
+          "strEvent": "Tottenham Hotspur vs Arsenal",
+          "idHomeTeam": "133616",
+          "strHomeTeam": "Tottenham Hotspur",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
+          "idAwayTeam": "133604",
+          "strAwayTeam": "Arsenal",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/30n9w11784549391.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:07Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:07Z",
+              "event_url": "https://www.thesportsdb.com/event/2494134-tottenham-hotspur-vs-arsenal",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/7941-st%c3%b6%c3%b0-2-sport-is-tv-schedule",
+                "/channel/8647-sky-sports-premier-league-tv-schedule",
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsPremierLeagueROI.uk@HD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4329",
+      "idAPIfootballv3": "40",
+      "idCup": "0",
+      "strLeague": "English League Championship",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/ty5a681688770169.png",
+      "strWebsite": "www.efl.com/competitions/efl-championship",
+      "leagueUrl": "https://www.thesportsdb.com/league/4329-english-league-championship",
+      "metadata": {
+        "leagueLogo": 48,
+        "last_sync_at": "2026-12-02T18:10:31Z"
+      },
+      "events": [
+        {
+          "idEvent": "2501468",
+          "idLeague": "4329",
+          "strLeague": "English League Championship",
+          "intRound": "19",
+          "dateEvent": "2026-12-06",
+          "strTime": "12:00:00",
+          "strTimestamp": "2026-12-06T12:00:00",
+          "strEvent": "Burnley vs Preston North End",
+          "idHomeTeam": "133623",
+          "strHomeTeam": "Burnley",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ql7nl31686893820.png",
+          "idAwayTeam": "133809",
+          "strAwayTeam": "Preston North End",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wqtwvw1448811512.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/zqdajl1782468136.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:18Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:18Z",
+              "event_url": "https://www.thesportsdb.com/event/2501468-burnley-vs-preston-north-end",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/8648-sky-sports-football-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsFootball.uk@HD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4482",
+      "idAPIfootballv3": "45",
+      "idCup": "1",
+      "strLeague": "FA Cup",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "No",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/vk7isd1598802862.png",
+      "strWebsite": "www.thefa.com/competitions/thefacup",
+      "leagueUrl": "https://www.thesportsdb.com/league/4482-fa-cup",
+      "metadata": {
+        "leagueLogo": 132,
+        "last_sync_at": "2026-12-02T18:10:33Z"
+      },
+      "events": [
+        {
+          "idEvent": "2627998",
+          "idLeague": "4482",
+          "strLeague": "FA Cup",
+          "intRound": "2",
+          "dateEvent": "2026-12-06",
+          "strTime": "12:15:00",
+          "strTimestamp": "2026-12-06T12:15:00",
+          "strEvent": "Salisbury vs Blackpool",
+          "idHomeTeam": "138025",
+          "strHomeTeam": "Salisbury",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/93wjuz1721324565.png",
+          "idAwayTeam": "133618",
+          "strAwayTeam": "Blackpool",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/utywru1448754934.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/pbpqzz1795519233.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:32Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:32Z",
+              "event_url": "https://www.thesportsdb.com/event/2627998-salisbury-vs-blackpool",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/7962-bbc-2-tv-schedule",
+                "/channel/6519-tnt-sports-2-tv-schedule"
+              ]
+            },
+            "channels": [
+              "TNTSports2.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2627997",
+          "idLeague": "4482",
+          "strLeague": "FA Cup",
+          "intRound": "2",
+          "dateEvent": "2026-12-06",
+          "strTime": "14:30:00",
+          "strTimestamp": "2026-12-06T14:30:00",
+          "strEvent": "AFC Fylde vs Luton Town",
+          "idHomeTeam": "135977",
+          "strHomeTeam": "AFC Fylde",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3906561703176936.png",
+          "idAwayTeam": "133888",
+          "strAwayTeam": "Luton Town",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v977eh1681319466.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/aiwiss1795519231.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:25Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:25Z",
+              "event_url": "https://www.thesportsdb.com/event/2627997-afc-fylde-vs-luton-town",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/8631-tnt-sports-ultimate-tv-schedule",
+                "/channel/6518-tnt-sports-1-tv-schedule"
+              ]
+            },
+            "channels": [
+              "TNTSports1.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2627990",
+          "idLeague": "4482",
+          "strLeague": "FA Cup",
+          "intRound": "2",
+          "dateEvent": "2026-12-06",
+          "strTime": "15:15:00",
+          "strTimestamp": "2026-12-06T15:15:00",
+          "strEvent": "Crewe Alexandra vs Plymouth Argyle",
+          "idHomeTeam": "134218",
+          "strHomeTeam": "Crewe Alexandra",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xurvtu1424033658.png",
+          "idAwayTeam": "133836",
+          "strAwayTeam": "Plymouth Argyle",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wod5cj1689630278.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/1hi08u1795519217.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:34Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:34Z",
+              "event_url": "https://www.thesportsdb.com/event/2627990-crewe-alexandra-vs-plymouth-argyle",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/6519-tnt-sports-2-tv-schedule"
+              ]
+            },
+            "channels": [
+              "TNTSports2.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2628000",
+          "idLeague": "4482",
+          "strLeague": "FA Cup",
+          "intRound": "2",
+          "dateEvent": "2026-12-06",
+          "strTime": "17:30:00",
+          "strTimestamp": "2026-12-06T17:30:00",
+          "strEvent": "Plymouth Parkway vs Barnet",
+          "idHomeTeam": "145238",
+          "strHomeTeam": "Plymouth Parkway",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/69am4a1682318191.png",
+          "idAwayTeam": "134402",
+          "strAwayTeam": "Barnet",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wyqvwq1447531659.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/zz54ga1795519237.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:27Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:27Z",
+              "event_url": "https://www.thesportsdb.com/event/2628000-plymouth-parkway-vs-barnet",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/8631-tnt-sports-ultimate-tv-schedule",
+                "/channel/6518-tnt-sports-1-tv-schedule"
+              ]
+            },
+            "channels": [
+              "TNTSports1.uk@HD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4356",
+      "strLeague": "Australian A-League",
+      "leagueUrl": "https://www.thesportsdb.com/league/4356-australian-a-league",
+      "metadata": {
+        "last_sync_at": "2026-12-05T00:36:30Z"
+      },
+      "events": [
+        {
+          "idEvent": "2540137",
+          "idLeague": "4356",
+          "strLeague": "Australian A-League",
+          "intRound": "6",
+          "dateEvent": "2026-12-06",
+          "strTime": "02:00:00",
+          "strTimestamp": "2026-12-06T02:00:00",
+          "strEvent": "Wellington Phoenix vs Adelaide United",
+          "idHomeTeam": "134475",
+          "strHomeTeam": "Wellington Phoenix",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4uj8271759632738.png",
+          "idAwayTeam": "134472",
+          "strAwayTeam": "Adelaide United",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wpyuwv1473454602.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/hkxavl1700302224.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-05T00:36:30Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-05T00:36:30Z",
+              "event_url": "https://www.thesportsdb.com/event/2540137-wellington-phoenix-vs-adelaide-united",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/224-sky-sport-1-nz-tv-schedule",
+                "/channel/6519-tnt-sports-2-tv-schedule"
+              ]
+            },
+            "channels": [
+              "TNTSports2.uk@HD"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "title": "Sky Sports Football",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47866",
+      "tvg": {
+        "id": "SkySportsFootball.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/9308/index.m3u8",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47868",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://kstv.us:8080/live/Kh2fHxR0c8/3333726709/47868.ts",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event 4K",
+      "url": "http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1281430.m3u8",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "4K"
+      }
+    },
+    {
+      "title": "Sky Sports Premier League",
+      "url": "http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/9334/index.m3u8",
+      "tvg": {
+        "id": "SkySportsPremierLeagueROI.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Premier League",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47871",
+      "tvg": {
+        "id": "SkySportsPremierLeagueROI.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "TNT Sports 1",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47850",
+      "tvg": {
+        "id": "TNTSports1.uk@HD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    },
+    {
+      "title": "TNT Sports 1",
+      "url": "http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894977&extension=ts&play_token=W2HvDO5iES",
+      "tvg": {
+        "id": "TNTSports1.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "TNT Sports 2",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47851",
+      "tvg": {
+        "id": "TNTSports2.uk@HD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    }
+  ]
+}
