@@ -1,0 +1,635 @@
+{
+  "leagues": [
+    {
+      "idLeague": "4328",
+      "idAPIfootballv3": "39",
+      "idCup": "0",
+      "strLeague": "English Premier League",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "strWebsite": "www.premierleague.com",
+      "leagueUrl": "https://www.thesportsdb.com/league/4328-english-premier-league",
+      "metadata": {
+        "leagueLogo": 47,
+        "last_sync_at": "2026-12-17T17:40:50Z"
+      },
+      "events": [
+        {
+          "idEvent": "2494156",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "16",
+          "dateEvent": "2026-12-19",
+          "strTime": "12:30:00",
+          "strTimestamp": "2026-12-19T12:30:00",
+          "strEvent": "Brentford vs Newcastle United",
+          "idHomeTeam": "134355",
+          "strHomeTeam": "Brentford",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png",
+          "idAwayTeam": "134777",
+          "strAwayTeam": "Newcastle United",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/h5mwd81793220263.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-18T00:36:11Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-18T00:36:11Z",
+              "event_url": "https://www.thesportsdb.com/event/2494156-brentford-vs-newcastle-united",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/6518-tnt-sports-1-tv-schedule",
+                "/channel/5938-usa-network-tv-schedule",
+                "/channel/5085-universo-tv-schedule",
+                "/channel/295-bein-sports-3-turkey-tv-schedule"
+              ]
+            },
+            "channels": [
+              "TNTSports1.uk@HD",
+              "USANetwork.us@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494157",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "16",
+          "dateEvent": "2026-12-19",
+          "strTime": "15:00:00",
+          "strTimestamp": "2026-12-19T15:00:00",
+          "strEvent": "Leeds United vs Fulham",
+          "idHomeTeam": "133635",
+          "strHomeTeam": "Leeds United",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png",
+          "idAwayTeam": "133600",
+          "strAwayTeam": "Fulham",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/rczm121784549410.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-18T05:36:48Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-18T05:36:48Z",
+              "event_url": "https://www.thesportsdb.com/event/2494157-leeds-united-vs-fulham",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/228-sky-sport-6-nz-tv-schedule",
+                "/channel/5938-usa-network-tv-schedule",
+                "/channel/5085-universo-tv-schedule",
+                "/channel/296-bein-sports-4-turkey-tv-schedule"
+              ]
+            },
+            "channels": [
+              "USANetwork.us@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494151",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "16",
+          "dateEvent": "2026-12-19",
+          "strTime": "17:30:00",
+          "strTimestamp": "2026-12-19T17:30:00",
+          "strEvent": "Liverpool vs Tottenham Hotspur",
+          "idHomeTeam": "133602",
+          "strHomeTeam": "Liverpool",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
+          "idAwayTeam": "133616",
+          "strAwayTeam": "Tottenham Hotspur",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/rxm8yu1784549405.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-18T00:36:06Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-18T00:36:06Z",
+              "event_url": "https://www.thesportsdb.com/event/2494151-liverpool-vs-tottenham-hotspur",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/8647-sky-sports-premier-league-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule",
+                "/channel/6969-telemundo-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule",
+                "/channel/295-bein-sports-3-turkey-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD",
+              "SkySportsPremierLeagueROI.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494155",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "16",
+          "dateEvent": "2026-12-20",
+          "strTime": "14:00:00",
+          "strTimestamp": "2026-12-20T14:00:00",
+          "strEvent": "Brighton and Hove Albion vs Ipswich Town",
+          "idHomeTeam": "133619",
+          "strHomeTeam": "Brighton and Hove Albion",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
+          "idAwayTeam": "133622",
+          "strAwayTeam": "Ipswich Town",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/i6h4w51784549409.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-19T00:37:14Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-19T00:37:14Z",
+              "event_url": "https://www.thesportsdb.com/event/2494155-brighton-and-hove-albion-vs-ipswich-town",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/232-sky-sport-select-nz-tv-schedule",
+                "/channel/5938-usa-network-tv-schedule",
+                "/channel/5085-universo-tv-schedule",
+                "/channel/8647-sky-sports-premier-league-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsPremierLeagueROI.uk@HD",
+              "USANetwork.us@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494158",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "16",
+          "dateEvent": "2026-12-20",
+          "strTime": "14:00:00",
+          "strTimestamp": "2026-12-20T14:00:00",
+          "strEvent": "Nottingham Forest vs Everton",
+          "idHomeTeam": "133720",
+          "strHomeTeam": "Nottingham Forest",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png",
+          "idAwayTeam": "133615",
+          "strAwayTeam": "Everton",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/gv514r1784549411.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-19T00:37:17Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-19T00:37:17Z",
+              "event_url": "https://www.thesportsdb.com/event/2494158-nottingham-forest-vs-everton",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/229-sky-sport-7-nz-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule",
+                "/channel/7017-nbcsn-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2494152",
+          "idLeague": "4328",
+          "strLeague": "English Premier League",
+          "intRound": "16",
+          "dateEvent": "2026-12-20",
+          "strTime": "16:30:00",
+          "strTimestamp": "2026-12-20T16:30:00",
+          "strEvent": "Arsenal vs Manchester United",
+          "idHomeTeam": "133604",
+          "strHomeTeam": "Arsenal",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
+          "idAwayTeam": "133612",
+          "strAwayTeam": "Manchester United",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/hrekhh1784549406.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-19T00:37:19Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-19T00:37:19Z",
+              "event_url": "https://www.thesportsdb.com/event/2494152-arsenal-vs-manchester-united",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/230-sky-sport-8-nz-tv-schedule",
+                "/channel/8646-sky-sports-main-event-tv-schedule",
+                "/channel/6969-telemundo-tv-schedule",
+                "/channel/7000-peacock-premium-tv-schedule"
+              ]
+            },
+            "channels": [
+              "SkySportsMainEvent.uk@HD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4329",
+      "idAPIfootballv3": "40",
+      "idCup": "0",
+      "strLeague": "English League Championship",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/ty5a681688770169.png",
+      "strWebsite": "www.efl.com/competitions/efl-championship",
+      "leagueUrl": "https://www.thesportsdb.com/league/4329-english-league-championship",
+      "metadata": {
+        "leagueLogo": 48,
+        "last_sync_at": "2026-12-16T17:40:53Z"
+      },
+      "events": [
+        {
+          "idEvent": "2501511",
+          "idLeague": "4329",
+          "strLeague": "English League Championship",
+          "intRound": "22",
+          "dateEvent": "2026-12-19",
+          "strTime": "12:30:00",
+          "strTimestamp": "2026-12-19T12:30:00",
+          "strEvent": "Swansea City vs Preston North End",
+          "idHomeTeam": "133614",
+          "strHomeTeam": "Swansea City",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/474rco1686920744.png",
+          "idAwayTeam": "133809",
+          "strAwayTeam": "Preston North End",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wqtwvw1448811512.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/jqigwd1782468190.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-18T05:36:19Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-18T05:36:19Z",
+              "event_url": "https://www.thesportsdb.com/event/2501511-swansea-city-vs-preston-north-end",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/5990-cbs-sports-network-usa-tv-schedule",
+                "/channel/6001-paramount-us-tv-schedule",
+                "/channel/8005-sky-sports-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBSSportsNetworkUSA.us@SD"
+            ]
+          }
+        },
+        {
+          "idEvent": "2501510",
+          "idLeague": "4329",
+          "strLeague": "English League Championship",
+          "intRound": "22",
+          "dateEvent": "2026-12-19",
+          "strTime": "15:00:00",
+          "strTimestamp": "2026-12-19T15:00:00",
+          "strEvent": "Norwich City vs Wolverhampton Wanderers",
+          "idHomeTeam": "133608",
+          "strHomeTeam": "Norwich City",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pabczm1679951464.png",
+          "idAwayTeam": "133599",
+          "strAwayTeam": "Wolverhampton Wanderers",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u9qr031621593327.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/q6fpyl1782468189.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-18T05:36:21Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-18T05:36:21Z",
+              "event_url": "https://www.thesportsdb.com/event/2501510-norwich-city-vs-wolverhampton-wanderers",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/5990-cbs-sports-network-usa-tv-schedule",
+                "/channel/6001-paramount-us-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBSSportsNetworkUSA.us@SD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4331",
+      "idAPIfootballv3": "78",
+      "idCup": "0",
+      "strLeague": "German Bundesliga",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+      "strWebsite": "www.bundesliga.com/en",
+      "leagueUrl": "https://www.thesportsdb.com/league/4331-german-bundesliga",
+      "metadata": {
+        "leagueLogo": 54,
+        "last_sync_at": "2026-12-17T17:41:04Z"
+      },
+      "events": [
+        {
+          "idEvent": "2508851",
+          "idLeague": "4331",
+          "strLeague": "German Bundesliga",
+          "intRound": "14",
+          "dateEvent": "2026-12-19",
+          "strTime": "17:30:00",
+          "strTimestamp": "2026-12-19T17:30:00",
+          "strEvent": "RB Leipzig vs Borussia Dortmund",
+          "idHomeTeam": "134695",
+          "strHomeTeam": "RB Leipzig",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zjgapo1594244951.png",
+          "idAwayTeam": "133650",
+          "strAwayTeam": "Borussia Dortmund",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tqo8ge1716960353.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/w2rkrc1754041629.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-18T05:36:49Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-18T05:36:49Z",
+              "event_url": "https://www.thesportsdb.com/event/2508851-rb-leipzig-vs-borussia-dortmund",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/5938-usa-network-tv-schedule",
+                "/channel/5007-s-sport-tv-schedule"
+              ]
+            },
+            "channels": [
+              "USANetwork.us@HD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4330",
+      "idAPIfootballv3": "179",
+      "idCup": "0",
+      "strLeague": "Scottish Premier League",
+      "strCurrentSeason": "2026-2027",
+      "strComplete": "yes",
+      "strBadge": "https://r2.thesportsdb.com/images/media/league/badge/72d3zc1688333496.png",
+      "strWebsite": "www.spfl.co.uk",
+      "leagueUrl": "https://www.thesportsdb.com/league/4330-scottish-premier-league",
+      "metadata": {
+        "leagueLogo": 64,
+        "last_sync_at": "2026-12-18T17:41:20Z"
+      },
+      "events": [
+        {
+          "idEvent": "2494522",
+          "idLeague": "4330",
+          "strLeague": "Scottish Premier League",
+          "intRound": "19",
+          "dateEvent": "2026-12-20",
+          "strTime": "14:30:00",
+          "strTimestamp": "2026-12-20T14:30:00",
+          "strEvent": "Rangers vs Heart of Midlothian",
+          "idHomeTeam": "133642",
+          "strHomeTeam": "Rangers",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zgrbl21788969413.png",
+          "idAwayTeam": "133643",
+          "strAwayTeam": "Heart of Midlothian",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/twqvyt1447597939.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/c5as4p1782193367.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-19T00:36:51Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-19T00:36:51Z",
+              "event_url": "https://www.thesportsdb.com/event/2494522-rangers-vs-heart-of-midlothian",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/5990-cbs-sports-network-usa-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBSSportsNetworkUSA.us@SD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4693",
+      "strLeague": "Azerbaijani Premier League",
+      "leagueUrl": "https://www.thesportsdb.com/league/4693-azerbaijani-premier-league",
+      "metadata": {
+        "last_sync_at": "2026-12-18T15:37:04Z"
+      },
+      "events": [
+        {
+          "idEvent": "2546714",
+          "idLeague": "4693",
+          "strLeague": "Azerbaijani Premier League",
+          "intRound": "16",
+          "dateEvent": "2026-12-19",
+          "strTime": "10:00:00",
+          "strTimestamp": "2026-12-19T10:00:00",
+          "strEvent": "Araz-Nax\u00e7\u0131van vs \u015eamax\u0131",
+          "idHomeTeam": "146883",
+          "strHomeTeam": "Araz-Nax\u00e7\u0131van",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zt02cf1689793480.png",
+          "intHomeScore": "0",
+          "idAwayTeam": "138336",
+          "strAwayTeam": "\u015eamax\u0131",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/iv49y41727588576.png",
+          "intAwayScore": "0",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/njc24l1758271487.jpg",
+          "strStatus": "1H",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-19T10:15:48Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-18T15:37:04Z",
+              "event_url": "https://www.thesportsdb.com/event/2546714-araz-nax%c3%a7%c4%b1van-vs-%c5%9eamax%c4%b1",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/4563-cbc-sport-aze-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBCSport.az@SD"
+            ],
+            "notifications_sent": [
+              "started"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "idLeague": "4849",
+      "strLeague": "English Womens Super League",
+      "leagueUrl": "https://www.thesportsdb.com/league/4849-english-womens-super-league",
+      "metadata": {
+        "last_sync_at": "2026-12-19T00:36:49Z"
+      },
+      "events": [
+        {
+          "idEvent": "2554413",
+          "idLeague": "4849",
+          "strLeague": "English Womens Super League",
+          "intRound": "13",
+          "dateEvent": "2026-12-20",
+          "strTime": "12:00:00",
+          "strTimestamp": "2026-12-20T12:00:00",
+          "strEvent": "Manchester City WFC vs Everton FC Women",
+          "idHomeTeam": "140218",
+          "strHomeTeam": "Manchester City WFC",
+          "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g5yrwh1599650049.png",
+          "idAwayTeam": "140225",
+          "strAwayTeam": "Everton FC Women",
+          "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dqul651605372004.png",
+          "strThumb": "https://r2.thesportsdb.com/images/media/event/thumb/sd95d61757101532.jpg",
+          "strStatus": "NS",
+          "metadata": {
+            "source": "channel_schedule",
+            "last_sync_at": "2026-12-19T00:36:49Z",
+            "channel_path_scrape": {
+              "checked_at": "2026-12-19T00:36:49Z",
+              "event_url": "https://www.thesportsdb.com/event/2554413-manchester-city-wfc-vs-everton-fc-women",
+              "http_status": 200,
+              "channel_paths_found": [
+                "/channel/6001-paramount-us-tv-schedule",
+                "/channel/231-sky-sport-9-nz-tv-schedule",
+                "/channel/5990-cbs-sports-network-usa-tv-schedule"
+              ]
+            },
+            "channels": [
+              "CBSSportsNetworkUSA.us@SD"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "title": "CBC Sport",
+      "url": "https://andro.2385437.xyz/checklist/androstreamlivecbcs.m3u8",
+      "tvg": {
+        "id": "CBCSport.az@SD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    },
+    {
+      "title": "CBS Sports Network USA",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/15944",
+      "tvg": {
+        "id": "CBSSportsNetworkUSA.us@SD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/9308/index.m3u8",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47868",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event",
+      "url": "http://kstv.us:8080/live/Kh2fHxR0c8/3333726709/47868.ts",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Main Event 4K",
+      "url": "http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1281430.m3u8",
+      "tvg": {
+        "id": "SkySportsMainEvent.uk@HD"
+      },
+      "quality": {
+        "label": "4K"
+      }
+    },
+    {
+      "title": "Sky Sports Premier League",
+      "url": "http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/9334/index.m3u8",
+      "tvg": {
+        "id": "SkySportsPremierLeagueROI.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "Sky Sports Premier League",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47871",
+      "tvg": {
+        "id": "SkySportsPremierLeagueROI.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "TNT Sports 1",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/47850",
+      "tvg": {
+        "id": "TNTSports1.uk@HD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    },
+    {
+      "title": "TNT Sports 1",
+      "url": "http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894977&extension=ts&play_token=W2HvDO5iES",
+      "tvg": {
+        "id": "TNTSports1.uk@HD"
+      },
+      "quality": {
+        "label": "1080P"
+      }
+    },
+    {
+      "title": "USA Network",
+      "url": "http://kstv.us:8080/jimmyrhale/JE1974aa$$/15905",
+      "tvg": {
+        "id": "USANetwork.us@HD"
+      },
+      "quality": {
+        "label": "720P"
+      }
+    }
+  ]
+}
